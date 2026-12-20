@@ -16,3 +16,8 @@ def test_button(page: Page):
 def test_button2(page: Page):
     page.goto("http://localhost:5173/")
     expect(page.get_by_role("navigation").get_by_role("button", name="Missions")).to_be_visible()
+
+def test_weapons(page: Page):
+    page.goto("http://localhost:5173/")
+    expect(page.get_by_role("navigation").get_by_role("button", name="Weapons")).to_be_visible()
+
