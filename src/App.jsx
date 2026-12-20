@@ -74,7 +74,7 @@ function App() {
 
 
       <section className="registry-panel">
-      <h1> Unity Nexus Allocation Registry</h1>
+      <h1>Unity Nexus Allocation Registry</h1>
         <p>Monitor and manage Unity Nexus mission resources</p>
         <p className="resource-count">Total Resource Records: {rows.length}</p>
 
